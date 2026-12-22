@@ -1,0 +1,1 @@
+export default function CategoryCard({category,onClick,active}){return <button onClick={onClick} className={`category-card ${category.color} ${active?"active":""}`}><span>{category.icon}</span><b>{category.name}</b></button>}
